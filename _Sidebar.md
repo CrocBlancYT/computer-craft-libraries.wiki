@@ -3,4 +3,4 @@
 
 Libraries
 
-- [Home](https://github.com/CrocBlancYT/computer-craft-libraries/wiki)
+- [Bitmap](https://github.com/CrocBlancYT/computer-craft-libraries/wiki/Bitmap)
