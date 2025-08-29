@@ -1,11 +1,13 @@
 # Bitmap
+## How to load
+*see [import](https://github.com/CrocBlancYT/computer-craft-libraries/wiki/import)*
 ```lua
 local bitmap = dofile("bitmap.lua")
 OR
 local bitmap = import("https://raw.githubusercontent.com/CrocBlancYT/computer-craft-libraries/refs/heads/main/src/bitmap.lua")
 ```
-*see [import](https://github.com/CrocBlancYT/computer-craft-libraries/wiki/import)*
 
+## Functions
 ### loadFromFile
 ```lua
 local bitmap_obj = bitmap.loadFromFile("file-name.bmp")
