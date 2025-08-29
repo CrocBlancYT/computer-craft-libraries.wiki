@@ -1,10 +1,39 @@
 # Bitmap
-### load
+### loadFromFile
 ```lua
-local bitmap_obj = bitmap.load("file-name.bmp")
+local bitmap_obj = bitmap.loadFromFile("file-name.bmp")
+```
+
+### loadFromBinary
+```lua
+local bin = https.get("https://github.com/CrocBlancYT/computer-craft-libraries/blob/main/demo/demo.bitmap1.bmp").readAll()
+local bitmap_obj = bitmap.loadFromBinary(bin)
 ```
 
 # Bitmap object
+## Functions
+
+### saveToFile
+```lua
+bitmap_obj:saveToFile("output.bmp")
+```
+
+### unload
+```lua
+local bin = bitmap_obj:unload()
+```
+
+### setPixel
+```lua
+bitmap_obj:setPixel(x,y, R,G,B)
+```
+
+### getPixel
+```lua
+local RGB = bitmap_obj:getPixel(x,y)
+```
+
+## Structure
 ```lua
 Bitmap object
 {
@@ -41,23 +70,4 @@ headers
         importantColors: number,
 }
 
-```
-
-### unload
-```lua
-local raw = bitmap_obj:unload()
-
-local handle = io.open("output.bmp", "wb")
-handle:write(raw)
-handle:close()
-```
-
-### setPixel
-```lua
-bitmap_obj:setPixel(x,y, R,G,B)
-```
-
-### getPixel
-```lua
-local RGB = bitmap_obj:getPixel(x,y)
 ```
