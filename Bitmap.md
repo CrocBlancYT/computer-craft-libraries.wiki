@@ -4,7 +4,7 @@ local bitmap = dofile("bitmap.lua")
 OR
 local bitmap = import("https://raw.githubusercontent.com/CrocBlancYT/computer-craft-libraries/refs/heads/main/src/bitmap.lua")
 ```
-*see [import](https://)*
+*see [import](https://github.com/CrocBlancYT/computer-craft-libraries/wiki/import)*
 
 ### loadFromFile
 ```lua
