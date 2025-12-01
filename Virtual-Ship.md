@@ -4,7 +4,7 @@
 ```lua
 local vship = dofile("vship.lua")
 OR
-local vship = import("https://raw.githubusercontent.com/CrocBlancYT/computer-craft-libraries/refs/heads/main/src/vship.lua")
+local vship = import(".../vship.lua")
 ```
 
 ## Functions
