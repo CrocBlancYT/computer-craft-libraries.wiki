@@ -4,7 +4,7 @@
 ```lua
 local bitmap = dofile("bitmap.lua")
 OR
-local bitmap = import("https://raw.githubusercontent.com/CrocBlancYT/computer-craft-libraries/refs/heads/main/src/bitmap/bitmap.lua")
+local bitmap = import(".../bitmap.lua")
 ```
 
 ## Functions
@@ -15,7 +15,7 @@ local bitmap_obj = bitmap.loadFromFile("file-name.bmp")
 
 ### loadFromBinary
 ```lua
-local bin = https.get("https://raw.githubusercontent.com/CrocBlancYT/computer-craft-libraries/refs/heads/main/src/bitmap/bitmap1.bmp").readAll()
+local bin = https.get(".../bitmap1.bmp").readAll()
 local bitmap_obj = bitmap.loadFromBinary(bin)
 ```
 
