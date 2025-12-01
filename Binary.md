@@ -4,7 +4,7 @@
 ```lua
 local bin = dofile("binary.lua")
 OR
-local bin = import("https://raw.githubusercontent.com/CrocBlancYT/computer-craft-libraries/refs/heads/main/src/binary.lua")
+local bin = import(".../binary.lua")
 ```
 
 ## Functions
