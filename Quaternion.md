@@ -4,7 +4,7 @@
 ```lua
 local quaternion = dofile("quaternion.lua")
 OR
-local quaternion = import("https://raw.githubusercontent.com/CrocBlancYT/computer-craft-libraries/refs/heads/main/src/quaternion.lua")
+local quaternion = import(".../quaternion.lua")
 ```
 
 ## Functions
