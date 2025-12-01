@@ -4,7 +4,7 @@
 ```lua
 dofile("vector.methods.lua")
 OR
-import("https://raw.githubusercontent.com/CrocBlancYT/computer-craft-libraries/refs/heads/main/src/vector.methods.lua")
+import(".../vector.methods.lua")
 ```
 
 ## Functions
